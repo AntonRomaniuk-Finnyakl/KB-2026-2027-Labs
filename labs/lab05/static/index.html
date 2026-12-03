@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме — Романюк Антон Олексійович</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        #skills strong { color: var(--accent); }
+    </style>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="page">
+
+        <header id="top" class="header">
+            <div class="header__main">
+                <h1>Романюк Антон Олексійович</h1>
+                <p><strong>Позиція:</strong> Студент Кібербезпеки/2 курс</p>
+                <button type="button" id="theme-toggle" class="btn btn--ghost">Темна тема</button>
+            </div>
+
+            <ul class="contacts">
+                <li>Місто: Lviv/Львів</li>
+                <li>Email: <a href="mailto:anton.romaniuk.kb.2025@lpnu.ua">anton.romaniuk.kb.2025@lpnu.ua</a></li>
+                <li>Телефон: <a href="tel:+380635903474">+38 (063) 590-34-74</a></li>
+                <li>GitHub: <a href="https://github.com/AntonRomaniuk-Finnyakl" target="_blank">github.com/AntonRomaniuk-Finnyakl</a></li>
+            </ul>
+        </header>
+
+        <main class="layout">
+
+            <div class="content">
+                <section class="card">
+                    <h2>Про себе</h2>
+                    <p>Захоплююся графічним дизайном та обробкою зображень у Adobe Photoshop, а також опановую основи 3D-моделювання. Вивчаю програмування для всебічного технічного розвитку</p>
+                </section>
+
+                <section class="card">
+                    <h2>Досвід роботи та проєкти</h2>
+
+                    <article class="entry">
+                        <h3>Графічний дизайнер — Фріланс</h3>
+                        <p class="period"><em>Період: 2022-2024 </em></p>
+                        <p>Створення графічного дизайну на замовлення та ведення власного творчого профілю в TikTok</p>
+                        <ul>
+                            <li>Виконав перші комерційні замовлення на розробку графіки в Adobe Photoshop (від ідеї до фінального рендеру).</li>
+                            <li>Спілкувався із замовниками, узгоджував вимоги та вносив правки відповідно до побажань клієнтів.</li>
+                            <li>Публікував власні дизайнерські роботи та 3D-графіку в TikTok для формування портфоліо та залучення аудиторії.</li>
+                        </ul>
+                    </article>
+
+                    <article class="entry">
+                        <h3>Університетська практика</h3>
+                        <p class="period"><em>Період: 2025-2026</em></p>
+                        <ul>
+                            <li>Виконання практичних завдань у межах навчання в університеті.</li>
+                            <li>Створення семантичної розмітки вебсторінок за допомогою HTML.</li>
+                        </ul>
+                    </article>
+                </section>
+
+                <section class="card" id="reviews">
+                    <h2>Відгуки роботодавців</h2>
+                    <div id="reviews-list" class="reviews">Завантаження…</div>
+                </section>
+            </div>
+
+            <aside class="sidebar">
+                <section class="card">
+                    <h2>Освіта</h2>
+                    <article class="entry">
+                        <h3>Національний університет "Львівська Політехніка"</h3>
+                        <p><strong>Спеціальність:</strong> Кібербезпека</p>
+                        <p class="period"><em>Роки навчання: 2025 – 2029</em></p>
+                    </article>
+                </section>
+
+                <section class="card" id="skills">
+                    <h2>Навички</h2>
+                    <ul>
+                        <li><strong>Мови програмування та технології:</strong> Python, HTML, Git</li>
+                        <li><strong>Інструменти та ПЗ:</strong> VS Code, Cisco Packet Tracer, Adobe Photoshop, Adobe After Effects, Blender </li>
+                        <li><strong>Іноземні мови:</strong> Англійська — B1</li>
+                    </ul>
+                </section>
+            </aside>
+
+        </main>
+
+        <footer class="footer">
+            <p style="text-align: center; font-size: 0.85rem; color: var(--muted);">© 2026 Романюк Антон Олексійович. Усі права захищено.</p>
+
+            <section class="sysinfo">
+                <h3>Дані в localStorage</h3>
+                <ul id="storage-info"></ul>
+            </section>
+        </footer>
+
+    </div>
+
+    <!-- Модальне вікно зворотного зв'язку (показується через 1 хвилину) -->
+    <div class="modal" id="contact-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal__box">
+            <button type="button" class="modal__close" id="modal-close" aria-label="Закрити">×</button>
+            <h2 id="modal-title">Зворотний зв’язок</h2>
+
+            <form id="contact-form" action="https://formspree.io/f/xyewvnak" method="POST">
+                <label>Ім’я
+                    <input type="text" name="name" required>
+                </label>
+                <label>Email
+                    <input type="email" name="email" required>
+                </label>
+                <label>Номер телефону
+                    <input type="tel" name="phone">
+                </label>
+                <label>Повідомлення
+                    <textarea name="message" rows="4" required></textarea>
+                </label>
+                <button type="submit" class="btn">Надіслати</button>
+                <p id="form-status" class="form-status" role="status"></p>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
